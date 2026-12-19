@@ -1,16 +1,29 @@
 ## Disharee Bhowmick
 
-PhD student in Computer Science at **Auburn University**, working with
-[Dr. Sathyanarayanan N. Aakur](https://saakur.github.io/).
+**AI / ML Engineer** · GenAI, RAG, LLM agents, computer vision, time series
+Nearly 4 years in industry at Cognizant (software engineer → data analyst → ML engineer → GenAI) and 2+ years of ML research at **Auburn University**.
+🔎 **Open to AI Engineer, ML Engineer and Data Scientist roles.**
 
-I work on making machine perception efficient and dependable over time —
-compressing long temporal sequences without discarding their structure, and
-adapting vision-language models to recognize events they were never trained on.
+### What I build
 
-**Interests:** temporal sequence summarization · open-world event segmentation ·
-vision-language models · multimodal LLMs · time series · agricultural sensing
+| Project | What it does | Tech |
+|---|---|---|
+| [**VeriFuse**](https://github.com/Dzb0110/verifies) | Explainable multimodal deepfake and misinformation detection for image, video, audio and captions | Python · multimodal ML · fusion |
+| [**LLM Fundamentals Lab**](https://github.com/Dzb0110/llm-fundamentals-lab) | Experiments that measure LLM behaviour: token cost, temperature, embeddings, chunking | Python · LLM APIs · embeddings |
+| [**CV–Job Map**](https://github.com/Dzb0110/cv-job-map) | Ranks job descriptions against a CV with embeddings and cosine similarity, plotted with PCA | sentence-transformers · scikit-learn |
+| [**STaTS**](https://github.com/Dzb0110/STaTS) | Unsupervised time-series compression: up to 30× smaller, keeping 85–90% of model accuracy | Python · *Pattern Recognition Letters* 2026 |
 
-### Selected work
+### Skills
+
+**GenAI:** LLM applications · RAG · hybrid search (BM25 + vector) · Chroma · prompt engineering · Azure OpenAI · LoRA fine-tuning · Transformers · vision-language models
+**ML:** supervised & unsupervised learning · CNNs · XGBoost · CatBoost · time series · anomaly detection · feature engineering · model evaluation · hypothesis testing
+**Engineering:** Python · SQL · FastAPI · Docker · CI/CD · MLflow · Azure ML · Databricks · Kubernetes · Git
+
+### Research
+
+I work on making machine perception efficient and dependable over time: compressing long temporal sequences without
+losing their structure, and adapting vision-language models to events they were never trained on.
+PhD research with [Dr. Sathyanarayanan N. Aakur](https://saakur.github.io/).
 
 - **STaTS: Structure-aware temporal sequence summarization via statistical window merging**
   *Pattern Recognition Letters*, Vol. 202, pp. 135–140, 2026 ·
